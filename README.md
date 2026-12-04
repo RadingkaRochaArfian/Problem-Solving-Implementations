@@ -303,6 +303,7 @@ Subarray Sums II [ [Problem](https://cses.fi/problemset/task/1661) || [Solution]
 160A [ [Problem](https://codeforces.com/problemset/problem/160/A) || [Solution](https://github.com/RadingkaRochaArfian/Problem-Solving-Implementations/blob/main/codeforces/160A.cpp) ]  
 2263B [ [Problem](https://codeforces.com/problemset/problem/2263/B) || [Solution](https://github.com/RadingkaRochaArfian/Problem-Solving-Implementations/blob/main/codeforces/2263B.cpp) ]  
 2260B [ [Problem](https://codeforces.com/problemset/problem/2260/B) || [Solution](https://github.com/RadingkaRochaArfian/Problem-Solving-Implementations/blob/main/codeforces/2260.cpp) ]  
+2258B1 [ [Problem](https://codeforces.com/problemset/problem/2258/B1) || [Solution](https://github.com/RadingkaRochaArfian/Problem-Solving-Implementations/blob/main/codeforces/2258B1.cpp) ]  
 
 ## LeetCode
 3622. [ [Problem](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product) || [Solution](https://github.com/RadingkaRochaArfian/Problem-Solving-Implementations/blob/main/leetcode/E_3622.java) ]  
