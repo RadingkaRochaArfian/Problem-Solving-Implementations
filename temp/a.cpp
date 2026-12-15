@@ -3,19 +3,25 @@ using namespace std;
 typedef long long ll;
 
 ll n;
-void solve() {
+void solve() {//gagal
     cin>>n;
-    for(ll k=n/2;k>=1;k--){
-        if(gcd(n,k)==1){
-            cout<<k<<endl;
-            return;
+    string s;cin>>s;
+    bool dif=true;
+    ll ans=0;
+    for(ll i=1;i<n;i++){
+        if(dif&&s[i-1]==s[i]){
+            ans++;
+            dif=false;
+        }else{
+            dif=true;
         }
     }
+    cout<<ans<<endl;
 }
 
 int main() {
     int t = 1;
-    // cin >> t;
+    cin >> t;
     while (t--) {
         solve();
     }
