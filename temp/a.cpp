@@ -2,21 +2,28 @@
 using namespace std;
 typedef long long ll;
 
-ll n;
-void solve() {//gagal
+void solve() {
+    ll n;
     cin>>n;
-    string s;cin>>s;
-    bool dif=true;
-    ll ans=0;
-    for(ll i=1;i<n;i++){
-        if(dif&&s[i-1]==s[i]){
-            ans++;
-            dif=false;
-        }else{
-            dif=true;
+    vector<ll>a(101);
+    for(ll i=0;i<n;i++){
+        ll x;cin>>x;
+        a[x]=1;
+    }
+    ll cnt=0;
+    for(ll i=100;i>=1;i--){
+        if(a[i]){
+            ll num=i;
+            for(ll j=1;j<=100;j++){
+                if(a[j]&&num>=j&&a[num-j]){
+                    a[i]=0;
+                    cnt++;
+                    break;
+                }
+            }
         }
     }
-    cout<<ans<<endl;
+    cout<<cnt<<endl;
 }
 
 int main() {
